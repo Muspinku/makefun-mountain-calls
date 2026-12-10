@@ -426,6 +426,7 @@ export function playerAction(world, action) {
     const res = useGear(world, action.slot, action.dx || 0, action.dy || 0);
     if (!res.ok) return { ok: false, msg: res.msg };
     world.stats.gearUses++;
+    world.log.push(res.msg);
     if (res.events) handleGearEvents(world, res.events);
     if (world.screen !== 'PLAY') return { ok: true, msg: res.msg, consumed: true };
     if (!res.skipTileEffects) {

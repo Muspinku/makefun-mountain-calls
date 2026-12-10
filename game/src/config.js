@@ -10,7 +10,7 @@ export const LOG_H = 96;
 export const PLAYER_HP = 8;
 export const SLOT_COUNT = 3;
 export const DEFAULT_SEED = 'MOUNTAIN-1';
-export const SHOT_SEED = '11';
+export const SHOT_SEED = '14';
 
 export const PALETTE = {
   bg: '#0a0e14',

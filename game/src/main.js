@@ -16,7 +16,7 @@ function announce(text) {
 }
 
 if (shotParam) {
-  const world = createWorld(seedParam || '11');
+  const world = createWorld(seedParam || '14');
   stageShot(world, shotParam);
   render(ctx, world);
   render(ctx, world);
