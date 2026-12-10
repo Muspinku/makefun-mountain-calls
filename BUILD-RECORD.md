@@ -14,4 +14,4 @@ An original desktop-browser ASCII roguelike in plain JavaScript, no libraries an
 - Design merged from three strategy sources: Grok (compliance, gates, screenshot order), Google AI (telegraphed puzzle combat, enemy archetypes, dual-purpose gear, 100-seed QA), ChatGPT (three-way tactical choice, relic burden, vertical slice, playtest and anti-exploit checks).
 - World logic (`game/src/world.js`) is browser-free and headless-testable; see `test-headless.mjs`.
 - Known design decisions: the True Clue is shown in the side panel from the start (the judge never plays, so the clue must be visible in the screenshots); the relic occupies one of the three gear slots; the pass mutates when the apex objective is completed.
-- first-commit: TBD by parent
+- first-commit: 553097db7f8257a26407926cd7e35b6e0f27a784
